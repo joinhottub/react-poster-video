@@ -1,0 +1,58 @@
+{
+  "name": "react-poster-video",
+  "version": "0.1.0",
+  "description": "Poster-first autoplay hero/cover video for React: the static image is the header, a muted loop fades in only when it can actually play. Respects prefers-reduced-motion, pauses off-screen, and survives blocked autoplay.",
+  "keywords": [
+    "react",
+    "video",
+    "hero",
+    "cover",
+    "autoplay",
+    "background-video",
+    "poster",
+    "prefers-reduced-motion",
+    "intersection-observer",
+    "nextjs"
+  ],
+  "license": "MIT",
+  "author": "Hottub, Inc. (https://joinhottub.com)",
+  "homepage": "https://github.com/joinhottub/react-poster-video#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joinhottub/react-poster-video.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joinhottub/react-poster-video/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "react": "^18.3.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3"
+  }
+}
